@@ -75,6 +75,9 @@ header.open .menu{display:flex}
 .photo{position:relative;overflow:hidden;border-radius:4px;background-color:#0E2240}
 .photo img,.photo video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 
+figcaption{font-size:13px;color:var(--muted);margin-top:10px}
+.dark figcaption{color:var(--soft)}
+
 .hero{min-height:100svh;display:flex;align-items:center;padding:130px 0 80px}
 .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:72px;align-items:center}
 .hero p{font-size:18px;max-width:38ch;margin:28px 0 40px}
@@ -249,7 +252,7 @@ footer{background:var(--navy);color:var(--soft);font-size:14px;padding-bottom:11
 </header>
 <section class="hero dark" id="inicio"><div class="wrap hero-grid">
 <div><h1 class="slogan" data-i18n-html="heroTitle">Não é só chegar.<br><em>É como você chega.</em></h1><p data-i18n="heroSub">Transporte executivo com cuidado do primeiro contato ao último trajeto.</p><div class="ctas"><a href="#reservar" class="btn" data-i18n="ctaBook">Reservar agora</a><a href="#" class="btn btn-ghost js-wa" data-i18n="ctaWa">Falar no WhatsApp</a></div></div>
-<div class="photo"><video class="hero-video" autoplay muted loop playsinline preload="auto" poster="video/hero-poster.jpg" aria-hidden="true"><source src="video/hero.mp4" type="video/mp4"></video></div>
+<figure><div class="photo"><video class="hero-video" autoplay muted loop playsinline preload="auto" poster="video/hero-poster.jpg" aria-hidden="true"><source src="video/hero.mp4" type="video/mp4"></video></div><figcaption data-i18n="ilu">Imagens ilustrativas</figcaption></figure>
 </div></section>
 
 <div class="trust"><div class="wrap"><ul>
@@ -258,7 +261,7 @@ footer{background:var(--navy);color:var(--soft);font-size:14px;padding-bottom:11
 <li><span data-i18n="tr4">Resposta em até 15 minutos</span></li><li><span data-i18n="tr5">São Paulo e todo o Brasil</span></li></ul></div></div>
 
 <section><div class="wrap two"><div><h2 data-i18n-html="pbTitle">Você não precisa arriscar com <em>quem não conhece.</em></h2><p class="lead" data-i18n="pbText">Contratar transporte é confiar sua agenda, sua segurança e sua imagem a alguém. Por isso, a FourVip é uma empresa formalizada, com pagamento seguro e um rosto por trás de cada serviço.</p></div>
-<div class="photo"><video class="lazy-video" muted loop playsinline preload="none" poster="video/carro-poster.jpg" aria-hidden="true"><source src="video/carro.mp4" type="video/mp4"></video></div></div></section>
+<figure><div class="photo"><video class="lazy-video" muted loop playsinline preload="none" poster="video/carro-poster.jpg" aria-hidden="true"><source src="video/carro.mp4" type="video/mp4"></video></div><figcaption data-i18n="ilu">Imagens ilustrativas</figcaption></figure></div></section>
 
 <section class="dark" id="pilares"><div class="wrap"><h2 data-i18n-html="plTitle">Quatro pilares em <em>cada trajeto.</em></h2>
 <div class="pillars"><div><h3 data-i18n="p1t">Experiência</h3><p data-i18n="p1d">Até o trajeto mais curto é pensado para ser lembrado.</p></div><div><h3 data-i18n="p2t">Cuidado</h3><p data-i18n="p2d">Condução tranquila e atenção ao que você precisa.</p></div><div><h3 data-i18n="p3t">Confiança</h3><p data-i18n="p3d">Para você, para a sua família, para a sua empresa e para quem você recebe.</p></div><div><h3 data-i18n="p4t">Discrição</h3><p data-i18n="p4d">Postura profissional e sigilo em cada atendimento. Sua rotina e suas conversas, sempre preservadas.</p></div></div></div></section>
@@ -269,7 +272,7 @@ footer{background:var(--navy);color:var(--soft);font-size:14px;padding-bottom:11
 
 <section class="dark" id="servicos"><div class="wrap"><h2 data-i18n-html="svTitle">Para cada compromisso, <em>o cuidado certo.</em></h2>
 <div class="rows"><div class="row"><h3 data-i18n="s2t">Transfer</h3><p data-i18n="s2d">Aeroportos, praias, outras cidades, outros estados.</p><a href="#reservar" class="link js-svc" data-svc="s2t" data-i18n="svCta">Solicitar orçamento</a></div><div class="row"><h3 data-i18n="s5t">Táxi aéreo</h3><p data-i18n="s5d">Pelo ar, com voos de empresa parceira.</p><a href="#reservar" class="link js-svc" data-svc="s5t" data-i18n="svCta">Solicitar orçamento</a></div><div class="row"><h3 data-i18n="s1t">Diária executiva</h3><p data-i18n="s1d">Carro e motorista com você, no ritmo da sua agenda.</p><a href="#reservar" class="link js-svc" data-svc="s1t" data-i18n="svCta">Solicitar orçamento</a></div><div class="row"><h3 data-i18n="s3t">Corporativo</h3><p data-i18n="s3d">Planos sob medida para a sua empresa, com nota fiscal.</p><a href="#empresas" class="link" data-i18n="svCtaCorp">Conhecer planos</a></div><div class="row"><h3 data-i18n="s4t">Eventos e casamentos</h3><p data-i18n="s4d">Para os noivos, para os convidados, para a chegada que todo mundo vai ver.</p><a href="#reservar" class="link js-svc" data-svc="s4t" data-i18n="svCta">Solicitar orçamento</a></div></div>
-<div class="photo ph-diaria" role="img" aria-label="Motorista abrindo a porta do carro executivo para a passageira"></div></div></section>
+<figure><div class="photo ph-diaria" role="img" aria-label="Motorista abrindo a porta do carro executivo para a passageira"></div><figcaption data-i18n="ilu">Imagens ilustrativas</figcaption></figure></div></section>
 
 <section class="fleet" id="frota"><div class="wrap"><h2 data-i18n-html="flTitle">O carro certo <em>para cada ocasião.</em></h2>
 <h3 data-i18n="g1">Executivo</h3><div class="carousel3d"><div class="c3-track"><div class="car"><div class="photo ph-corolla" role="img" aria-label="Sedan (imagem ilustrativa)"></div><b>Sedan</b><span data-i18n="c1p">Até 3 passageiros</span><span data-i18n="c1b">Até 4 malas</span><a class="link js-car" draggable="false" href="#reservar" data-car="Sedan" data-i18n="svCta">Solicitar orçamento</a></div><div class="car"><div class="photo ph-commander2" role="img" aria-label="SUV (imagem ilustrativa)"></div><b>SUV</b><span data-i18n="c2p">Até 6 passageiros</span><span data-i18n="c2b">Até 6 malas</span><a class="link js-car" draggable="false" href="#reservar" data-car="SUV" data-i18n="svCta">Solicitar orçamento</a></div><div class="car"><div class="photo ph-scudo" role="img" aria-label="Minivan (imagem ilustrativa)"></div><b>Minivan</b><span data-i18n="c3p">Até 7 passageiros</span><span data-i18n="c3b">Até 10 malas</span><a class="link js-car" draggable="false" href="#reservar" data-car="Minivan" data-i18n="svCta">Solicitar orçamento</a></div></div><div class="c3-nav"><button class="c3-prev" aria-label="Anterior">←</button><div class="c3-dots"></div><button class="c3-next" aria-label="Próximo">→</button></div></div>
@@ -468,6 +471,7 @@ const T = {
   "lPax": "Passageiros",
   "lBags": "Bagagens",
   "lCar": "Veículo",
+  "ilu": "Imagens ilustrativas",
   "g1": "Executivo",
   "g2": "Blindado",
   "g3": "Blindado luxo",
@@ -598,6 +602,7 @@ const T = {
   "lPax": "Passengers",
   "lBags": "Luggage",
   "lCar": "Vehicle",
+  "ilu": "Illustrative images",
   "g1": "Executive",
   "g2": "Armored",
   "g3": "Luxury armored",
@@ -728,6 +733,7 @@ const T = {
   "lPax": "Pasajeros",
   "lBags": "Maletas",
   "lCar": "Vehículo",
+  "ilu": "Imágenes ilustrativas",
   "g1": "Ejecutivo",
   "g2": "Blindado",
   "g3": "Blindado de lujo",
